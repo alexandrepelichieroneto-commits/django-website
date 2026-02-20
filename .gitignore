@@ -20,3 +20,25 @@ db.sqlite3
 # Arquivos do sistema
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Arquivos de ambiente Python
+*.egg-info/
+dist/
+build/
+
+# Cache de ferramentas
+.pytest_cache/
+.mypy_cache/
+
+# Arquivos de cobertura de testes
+.coverage
+htmlcov/
+
+# Arquivos de IDE adicionais
+.idea/
+
+# Arquivos temporários do Windows
+*.tmp
